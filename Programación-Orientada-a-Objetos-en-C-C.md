@@ -171,4 +171,4 @@ Desplaza el 3 de Enero dos unidades. Ese puntero me apunta a mi, paso de 8 a 12h
 Si todos me apuntais a mi, es para las fechas que no me han dado problemas.
 Si escalas el 3 de Enero, se dice ¿estas apuntando al estandar?SI. A ese no le toques. Te haces una copia para ese tio (le das los valores del estandar y lo desplazas).
 
- 
+ d3_2_36_41
