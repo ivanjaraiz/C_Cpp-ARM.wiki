@@ -99,3 +99,8 @@ Nota: esto hay que liberarlo luego, porque sino esta memoria se queda chupando.
 **...**
 
 **delete pOrigen;**
+
+Indexo el intervalo correspondiente en el array y cuando sea desplazado, pues desplazado. 
+
+***
+
