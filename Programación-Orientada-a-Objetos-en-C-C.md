@@ -78,5 +78,7 @@ Se tiene la clase Fecha, que tiene un objeto que recibe el mensaje diferencia y 
 Solo una fecha. 
 
 Quiero definir un objeto que se llave newFecha de tipo Fecha y llame al constructor de fecha con los parámetros 1, 1, anio. 
+
 **Fecha newFecha (1,1,anio);**  // ESTA MAL PORQUE 3 ENTEROS NO ES UN FECHA, son tres trozos de marilyn.
+
 **NO ES LO MISMO EL TODO QUE EL CONJUNTO DE LAS PARTES. **
