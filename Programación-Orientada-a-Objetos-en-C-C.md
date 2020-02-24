@@ -147,3 +147,14 @@ rollito de limpieza y se está hablando al mundo entero de los intervalos, de un
 **AY TE VAN A FALTAR PALABRAS**
 
 Estaría muy bien Array de Intervalos y Array de anulados porque es un tema de Contrato de Limpieza no de Intervalo.
+No se va a manchar el mundo de los intervalos por un tema que otros intervalos no tienen. 
+
+**idea: **una estructura u otra clase. Que contenga el día y si se va a limpiar o no. 
+La Fecha, si se va a limpiar o no, el intervalo de horas. (CHAPU!!)
+Una estructura, que tuviera intervalo y fecha y si se limpia o no. Tengo intervalos que no quiero tener intervalos. 
+
+**¿de que manera puedo tener un objeto y de repente dejar de tenerlo?**
+
+Correspondencia del orden de la fecha que ocupa dentro del año, y la posición del array. Me interesa porque así encuentro 
+muy fácilmente el intervalo de la fecha. Si lo empiezas a quitar, mover.. Eso se jode. 
+
