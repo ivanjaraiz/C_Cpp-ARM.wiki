@@ -12,12 +12,16 @@ Tengo un clase Contrato de limpieza, en la cual estoy implementado la parte priv
 * Intervalo intervaloNormal (Este va desde 8 - 12)
 
 Si quiero inicializar los intervalos de de un array de intervalos ,¿Cómo lo hago?. 
-* **opción 1:** Intervalo normal es un objeto que no es de esta clase, por lo tanto no puedes acceder a sus atributos porque 
-  esta en la parte privada. Luego se debe hacer un for recorriendo el array por todos los días del año, incluyendo 
+* **opción 1:** Intervalo normal es un objeto que no es de esta clase, por lo tanto no puedes acceder a sus atributos 
+ porque esta en la parte privada. Luego se debe hacer un for recorriendo el array por todos los días del año, incluyendo 
   el intervalonormal y estableciendo su maximo y mínimo. 
+** fallo de opción 1: ** No se está planteando el nivel correctamente. 
 
 * **explicación opción 1:** El intervalo normal lo tienen incializado a 8, 12. Y posteriormente recorren el array poniendo 
  en cada intervalo el mínimo del intervalo normal que es 8 y el máximo en el intervalo normal que es un 12. 
+ Esta opción es MUY REDUNDANTE, MUY POCO A POCO. No se tratan los intervalos a nivel de intervalo. Estas tratando los  
+ intervalos a nivel de los intervalos, es decir, estas haciendo tu el trabajo de los intervalos. 
+
 * **Respuesta a la explicación opción 1:** Se puede asignar a cada elemento del array el intervalo normal directamente. 
  **this->intervalos[i] = intervaloNormal;**
 
@@ -35,3 +39,17 @@ Si quiero inicializar los intervalos de de un array de intervalos ,¿Cómo lo ha
 * El intervalo tiene un constructor sin parámetros, este se inicializa con los valores que tiene el constructor si parámetros. 
 
 * Si no tiene constructores, sale indefinido. Es decir, los intervalos del array e intervalo normal están sin con valores random. 
+
+***
+La opción 1, es un poco MARUJA, es decir, te dicen como tiene que hacerse y además lo hace. Te da un orden y se inmiscuye en como la están llevando a cabo. Entonces volviendo al ejemplo, el contrato de limpieza está diciendo a intervalo normal lo siguiente: 
+
+1. IntervaloNormal, toma tu mínimo. IntervaloNormal toma tu máximo... (Esto es maruja).
+
+ Un señor contrato de limpieza, yo no estoy para andar con estas mariconadas. Entonces la pregunta es: 
+**¿Yo puedo asignar un objeto a otro?**
+OJO!! si tiene un atributo que es un puntero, ¿que pasaría?.UFF!
+
+
+
+
+
