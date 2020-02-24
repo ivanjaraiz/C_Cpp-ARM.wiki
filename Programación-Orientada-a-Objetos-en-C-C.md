@@ -154,7 +154,15 @@ La Fecha, si se va a limpiar o no, el intervalo de horas. (CHAPU!!)
 Una estructura, que tuviera intervalo y fecha y si se limpia o no. Tengo intervalos que no quiero tener intervalos. 
 
 **¿de que manera puedo tener un objeto y de repente dejar de tenerlo?**
+Pues en vez de tener 365 intervalos, tendremos 365 punteros a intervalo. En el constructor me construyo los 365 intervalos de 8 a 12h. Si me dice desplazar en vez de poner "." pongo "->". Y en anulado hago un **DELETE** de esa posición de memoria. Si le meto NULL, me olvido de el, pero se queda chupando. 
 
 Correspondencia del orden de la fecha que ocupa dentro del año, y la posición del array. Me interesa porque así encuentro 
 muy fácilmente el intervalo de la fecha. Si lo empiezas a quitar, mover.. Eso se jode. 
+
+**¿no puedo tener un día estandar al que todos apunten?**
+
+Si tengo un array de punteros a un intervalo base.
+Ostias!!! si yo voy a crear 365 intervalos con los mismos valores! Es una gilipollez! porque no mejor construir un objeto intervalo estandar y los 365 punteros apuntan al mismo objeto. Porque tienes lo métodos que te modifican pero no te devuelven. Pues que vas a tener distintos punteros que vas a tener que no tenias que haber modificado apuntando a una dirección que has modificado en otro momento. 
+
+
 
