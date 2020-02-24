@@ -122,10 +122,7 @@ Puedo poner el escalar a 0.
 
 Si yo fuera software y estoy escribiendo en papel ¿Qué hago?. tacho, lo borro, pero nunca lo pondría a 0.
 **PROGRAMAR LO QUE GESTIONAS A MANO, LA GENTE TE ENTIENDE. **
-
-
 ***
-
 **tengo que encontrar a la persona mas alta de todas ¿Cómo lo hago?**
 Tengo que inicializar el primer valor, y para mí esta es la persona mas alta. 
 Ahora del segundo en adelante, si alguno de ellos es mayor que el mayor pues entonces me quedo con el mas alto. 
@@ -133,4 +130,20 @@ Es decir, según entran lo comparo con el más alto y si es el más alto pues se
 
 **PROGRAMAR PARA QUE SE ENTIENDA; NO PARA QUE FUNCIONE;**
 
+Para empezar, quiero los 365 objetos intervalo en mi array, pero luego si me empiezan a anular intervalos los quito. 
 
+**¿DE un array de intervalo yo puedo quitar un cacho?**
+
+NO. 
+
+opción 1: Pero puedo poner una lista de flags o booleanos, en rollo paralelo indicando cual está y cual no. Y antes de tocar cualquier intervalo miro si está anulado o no anulado. 
+
+opción 2: meter atributo anulado en la clase intervalo. Cada intervalo tiene un booleano que dice si está anulado y meto 
+anulado en la clase intervalo. Porque no es de la clase intervalo. NO ES COHESIVO.
+El intervalo que tenemos todos en la cabeza es un intervalo mínimo y máximo. Eso de que está anulado o no anulado es tu 
+rollito de limpieza y se está hablando al mundo entero de los intervalos, de un tema de tu mierda. 
+
+
+**AY TE VAN A FALTAR PALABRAS**
+
+Estaría muy bien Array de Intervalos y Array de anulados porque es un tema de Contrato de Limpieza no de Intervalo.
