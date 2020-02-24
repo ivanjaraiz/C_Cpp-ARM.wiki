@@ -63,4 +63,13 @@ Soy clase Contrato de limpieza, con la fecha accedo a uno mis atributos (privado
 sino que pongo **"."** 
 
 
+Cuanto se construye se tiene que decir de que año es el contrato. 
+this->anio (anio)
+De esta manera puedo corroborar que esta fecha es de este año. 
+fecha.get(years)= anio;
+Porque no tiene sentido escalar una fecha que no sea de este contrato. 
 
+
+***
+
+**Método diferencia de fechas, ¿Cómo sería?**
