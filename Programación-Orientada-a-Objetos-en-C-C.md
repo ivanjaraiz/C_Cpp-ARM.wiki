@@ -103,4 +103,34 @@ Nota: esto hay que liberarlo luego, porque sino esta memoria se queda chupando.
 Indexo el intervalo correspondiente en el array y cuando sea desplazado, pues desplazado. 
 
 ***
+**método escalar()**
+
+tengo que saber que me están dando una fecha del año correspondiente. 
+
+int contratoLimpieza::numdias (Fecha fecha)
+return fechaDiferencia(origen);
+
+**int numDias = this->numDias (fecha);**
+le asigno a la variable numDias el valor de que devuelve el método numDias (fecha);
+
+***
+**método anular**
+1. En el contrato de limpieza comprueba que es el anio correcto. 
+2. Me calculo el numDias para indexar.
+¿cómo hago anular?
+Puedo poner el escalar a 0. 
+
+Si yo fuera software y estoy escribiendo en papel ¿Qué hago?. tacho, lo borro, pero nunca lo pondría a 0.
+**PROGRAMAR LO QUE GESTIONAS A MANO, LA GENTE TE ENTIENDE. **
+
+
+***
+
+**tengo que encontrar a la persona mas alta de todas ¿Cómo lo hago?**
+Tengo que inicializar el primer valor, y para mí esta es la persona mas alta. 
+Ahora del segundo en adelante, si alguno de ellos es mayor que el mayor pues entonces me quedo con el mas alto. 
+Es decir, según entran lo comparo con el más alto y si es el más alto pues se asigna como el más alto. 
+
+**PROGRAMAR PARA QUE SE ENTIENDA; NO PARA QUE FUNCIONE;**
+
 
