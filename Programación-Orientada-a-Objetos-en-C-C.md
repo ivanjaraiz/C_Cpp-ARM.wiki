@@ -18,6 +18,8 @@ Si quiero inicializar los intervalos de de un array de intervalos ,¿Cómo lo ha
 
 * **explicación opción 1:** El intervalo normal lo tienen incializado a 8, 12. Y posteriormente recorren el array poniendo 
  en cada intervalo el mínimo del intervalo normal que es 8 y el máximo en el intervalo normal que es un 12. 
+* **Respuesta a la explicación opción 1:** Se puede asignar a cada elemento del array el intervalo normal directamente. 
+ **this->intervalos[i] = intervaloNormal;**
 
 * **opción 2:** Puedes acceder a su método de su clase intervalo y la propia clase accede a los atributos que tenga que 
  acceder. Te da igual realmente como estén, es decir, cuando tu inicializas intervalo no tienes que añadirle el mínimo y
