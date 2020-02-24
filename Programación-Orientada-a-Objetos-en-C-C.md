@@ -58,6 +58,7 @@ OJO!! si tiene un atributo que es un puntero, ¿que pasaría?.UFF!
 
 ***
 **array de objetos intervalo**
+
 Soy clase Contrato de limpieza, con la fecha accedo a uno mis atributos (privados). Accedo a un array de objetos intervalo. Luego **Indexo** para coger uno de los objetos intervalo. 
 
 
