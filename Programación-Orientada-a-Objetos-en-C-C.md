@@ -1,3 +1,8 @@
+## IMPORTANTE
+* Practicar la cohesividad. 
+* No reutilizar métodos. 
+* Practicar acoplamiento. 
+
 ## Explicaciones
 
 1. Implantar una clase es manejar objetos de otras clases. 
