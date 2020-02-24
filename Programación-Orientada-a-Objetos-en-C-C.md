@@ -93,6 +93,9 @@ new Fecha (1,1,anio) ==> Esto devuelve la dirección a un objeto. Y el objeto es
 
 Nota: esto hay que liberarlo luego, porque sino esta memoria se queda chupando. 
 
+
 **Fecha *pOrigen= new Fecha (1,1,anio);**
+
 **...**
+
 **delete pOrigen;**
