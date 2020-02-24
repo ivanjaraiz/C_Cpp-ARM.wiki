@@ -164,5 +164,11 @@ muy fácilmente el intervalo de la fecha. Si lo empiezas a quitar, mover.. Eso s
 Si tengo un array de punteros a un intervalo base.
 Ostias!!! si yo voy a crear 365 intervalos con los mismos valores! Es una gilipollez! porque no mejor construir un objeto intervalo estandar y los 365 punteros apuntan al mismo objeto. Porque tienes lo métodos que te modifican pero no te devuelven. Pues que vas a tener distintos punteros que vas a tener que no tenias que haber modificado apuntando a una dirección que has modificado en otro momento. 
 
+Desplaza el 3 de Enero dos unidades. Ese puntero me apunta a mi, paso de 8 a 12h, paso a 10-14h. 
 
+**¿cuando hago una copia?**
 
+Si todos me apuntais a mi, es para las fechas que no me han dado problemas.
+Si escalas el 3 de Enero, se dice ¿estas apuntando al estandar?SI. A ese no le toques. Te haces una copia para ese tio (le das los valores del estandar y lo desplazas).
+
+ 
