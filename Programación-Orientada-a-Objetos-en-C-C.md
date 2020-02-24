@@ -14,9 +14,9 @@ Tengo un clase Contrato de limpieza, en la cual estoy implementado la parte priv
 Si quiero inicializar los intervalos de de un array de intervalos ,¿Cómo lo hago?. 
 * **opción 1:** Intervalo normal es un objeto que no es de esta clase, por lo tanto no puedes acceder a sus atributos 
  porque esta en la parte privada. Luego se debe hacer un for recorriendo el array por todos los días del año, incluyendo 
-  el intervalonormal y estableciendo su maximo y mínimo. 
+  el intervalonormal y estableciendo su maximo y mínimo.
 
-** fallo de opción 1:** No se está planteando el nivel correctamente. 
+** fallo de opción 1:** No se está planteando el nivel correctamente, es decir, como que los colaboradores no saben hacer su trabajo. De esta manera, tu no te metes en la vida de los demás y tenemos un reparto equilibrado de responsabilidad. 
 
 * **explicación opción 1:** El intervalo normal lo tienen incializado a 8, 12. Y posteriormente recorren el array poniendo 
  en cada intervalo el mínimo del intervalo normal que es 8 y el máximo en el intervalo normal que es un 12. 
