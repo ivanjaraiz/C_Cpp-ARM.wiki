@@ -12,4 +12,5 @@ Tengo un clase Contrato de limpieza, en la cual estoy implementado la parte priv
 * Intervalo intervaloNormal (Este va desde 8 - 12)
 
 Si quiero inicializar los intervalos de de un array de intervalos ,¿Cómo lo hago?. 
-* opción 1: 
+* opción 1: Intervalo normal es un objeto que no es de esta clase, por lo tanto no puedes acceder a sus atributos porque 
+            esta en la parte privada. 
