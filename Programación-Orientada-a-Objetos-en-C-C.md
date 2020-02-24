@@ -82,3 +82,17 @@ Quiero definir un objeto que se llave newFecha de tipo Fecha y llame al construc
 **Fecha newFecha (1,1,anio);**  // ESTA MAL PORQUE 3 ENTEROS NO ES UN FECHA, son tres trozos de marilyn.
 
 **NO ES LO MISMO EL TODO QUE EL CONJUNTO DE LAS PARTES. **
+
+Tres entero recubiertos de la capsula fecha, permiten métodos de fecha. Sin la capsula no son una fecha, y no se tiene ninguna operación disponible, tienes 3 enteros. 
+
+**Fecha newFecha (origen);**
+
+¿Si lo quiero dinámico?
+
+new Fecha (1,1,anio) ==> Esto devuelve la dirección a un objeto. Y el objeto espera un objeto de la clase Fecha entonces le metemos "*".
+
+Nota: esto hay que liberarlo luego, porque sino esta memoria se queda chupando. 
+
+**Fecha *pOrigen= new Fecha (1,1,anio);**
+**...**
+**delete pOrigen;**
