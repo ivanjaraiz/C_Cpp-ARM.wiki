@@ -15,12 +15,7 @@ Depende de lo que intentes hacer. Puede verificar el compilador si su programa q
 
 Debe verificar la documentación de cada compilador para poder detectar las diferencias al compilar. Recuerdo que la cadena de herramientas gnu (gcc) tiene algunas funciones en la biblioteca C (libc) que no están en otras cadenas de herramientas (como Visual C, por ejemplo). De esta manera, si desea utilizar esas funciones fuera de los productos básicos, debe detectar que está utilizando GCC, por lo que el código que debe usar sería el siguiente:
 
-#ifdef __GNUC__
-// do my gcc specific stuff
-#else
-// ... handle this for other compilers
-#endif
-
+Una de las respuestas de aparecen directamente los mácros para detectar dependiendo del sistema operativo. 
 
 
 * fuentes: 
