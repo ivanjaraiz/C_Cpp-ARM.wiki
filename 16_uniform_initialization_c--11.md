@@ -1,0 +1,1 @@
+El uso principal es para que no tener errores de tipos. Por ejemplo, asignar un valor float a un entero, si no es uniform te da un warning, pero si es uniform directamente te da un error. 
