@@ -6,3 +6,9 @@ En C++11 se introduce un nuevo tipo de null, que es nullptr.
 
 nullptd: es un macro mas seguro y mejor que la macro NULL. 
 Siempre usar entonces nullptr para inicializar punteros que la macro NULL. 
+
+
+Intentar leer o escribir un puntero a NULL o nullptr da error!!! no hacerlo! 
+	int *ptr = nullptr;
+	//int* ptr = &x;	
+	cout << *ptr << endl;
