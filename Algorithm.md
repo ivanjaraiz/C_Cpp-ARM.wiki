@@ -16,4 +16,23 @@ Si se tiene el algotirmo, entonces empezamos a usar el código para meterlo en l
 
 Por un lado, tenemos el algoritmo, que sería seudo código, y por otro lado sería el lenguaje de programación c++ con su sintasis. 
 
+Por ejemplo, tenemos el siguiente pseudocodigo: 
+
+/* algoritmo de funcionamiento
+Algorithm_Average(List, n)
+{
+    sum<-0;
+    //Para cada elemento x en lista
+    begin
+            sum<-sum+x;
+    end;
+
+    arg<-sum/n;
+
+    return arg;
+}
+*/
+
+No es ni español, ni tampoco es C/C++, es el algoritmo. 
+
 
