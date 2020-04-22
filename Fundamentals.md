@@ -30,4 +30,9 @@ El programa necesita datos desde Keyboard o visualizar en display de algún moni
 Los dispositivos de entrada/salida tiene su belong memory,lo que serái un buffer de entrada o buffer de salida. 
 El programa no visualiza directamente, sino que escupe los datos en el frame buffer o buffer de salida para visualizar posteriormente en pantalla. Entonces, si el programa lee en contenido de datos en el buffer desde memoria principal puede procesar estos datos. 
 
-El PC trabaja en un sistema de números binários. Este es un sistema eletrónico que trabaja con voltajes. Depedendiendo del nivel de voltaje se entiende como uno u otro nivel binario. Entendiendo un nivel bajo como '0' y un nivel alto como '1'.   
+El PC trabaja en un sistema de números binários. Este es un sistema eletrónico que trabaja con voltajes. Depedendiendo del nivel de voltaje se entiende como uno u otro nivel binario. Entendiendo un nivel bajo como '0' y un nivel alto como '1'.  
+
+Cada conjunto de valores, '1' y '0' pueden formar un patrón o una instrucción. 
+Por ejemplo, si se tiene un bytes, se tiene 2³ tipos de patrones o mensajes o comandos diferentes.
+
+La unidad central de proceso , CPU, entiende lenguaje binario. 
