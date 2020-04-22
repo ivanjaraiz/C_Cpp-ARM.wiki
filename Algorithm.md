@@ -35,4 +35,5 @@ Algorithm_Average(List, n)
 
 No es ni español, ni tampoco es C/C++, es el algoritmo. 
 
+Algoritmo creado con Qt. El nombre del proyecto es test_Algorithm.
 
