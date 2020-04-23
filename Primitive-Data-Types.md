@@ -21,10 +21,24 @@ Tipos de datos=== tamaño === Range
 
 int                2 or 4     -32768 to 32767
 
-float              4          -3.4*10-38 to 3.4*10 38
+float              4          -3.4*10-38 to 3.4*10 38;
 
 char               1          -128 to 127
 
 bool               undefined   true/False
 
 ____________________________________________________
+
+Es importante decir que los caracteres ASCII se utilizan en el teclado por ejemplo. Un caracter '0' sería un tipo. 
+Decir tb que.. un byte , es decir, 8 bits, tiene 128 combinaciones y sería la tabla ASCII. 
+
+
+Los modificadores son: 
+
+unsigned
+
+long
+
+Para enteros, si usas long el int sera de 4 bytes o 8 bytes, dependiendo del compilador. 
+
+long double serían 10 bytes. 
