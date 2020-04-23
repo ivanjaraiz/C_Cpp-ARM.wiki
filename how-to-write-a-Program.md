@@ -36,11 +36,16 @@ using namespace std;
 int main()
 {
  sting name;
+
  cout << "May I know your name";
+
  cin >> name;
+
  // para obtener nombres de personas
  getline(cin,name);
+
  cout << "Welcome Mr.Miss" << name;
+
  return 0;
 }
 
