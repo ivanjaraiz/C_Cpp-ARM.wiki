@@ -48,3 +48,11 @@ Ejecutamos el .exe y se corre el programa en memoria principal. La memoría prin
 el programa en lenguaje máquina corre en la sección de código. El .exe se copia a memoria principal y se ejecuta por la CPU. Entonces, el cargar el fichero desde HDD a memoria principal es Loading!!
 
 El sistema operativo se encarga de traer el archivo desde HDD a main memory. Justo después la CPU ejecuta el programa que corre en memoria principal. 
+
+EL sistema operativo, que está corriendo en memoria, se encarga de posicionar el binario en memoria y correrlo y la CPU se encarga de ejecutarlo. 
+
+***
+Ejecucción
+
+El codigo está formado por datos e instrucciones. 
+La variables corren en la stack, es decir, la memoria stack es para creación de variables y la sección de codigo para el programa en si mismo. Luego, la heap es la memoria dinámica deslocalizada. 
