@@ -1,0 +1,3 @@
+Cuando tenemos if- esle anidado significa que dentro del primer else, tenemos otro if-else, y dentro del segundo else, tenemos otro if-else, ect...
+
+Por ejemplo, si tenemos un programa con los días de la semana, y para sacar por pantalla el miércoles.. tenemos que chequear que no es lunes, ni martes.. es decir... se realizan chequeos que se podría ahorrar??? si . 
