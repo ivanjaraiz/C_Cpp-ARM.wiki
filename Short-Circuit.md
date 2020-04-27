@@ -1,0 +1,2 @@
+if (a>b && a>c), si la primera condición no se cumple, no se evalua la segunda, porque ya NO entra en el if. 
+if (a<b || a>c), si la primera condición se cumple, no evalua la sengún , porque ya entra en el if. 
