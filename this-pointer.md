@@ -1,0 +1,2 @@
+EL puntero this se usa con en una clase cuando queremos eliminar ambiguedad o se quiere referir a un miembro de la clase del objeto actual. 
+Es muy útil es objetos de C++ para referirse a miembros del objeto actual. 
