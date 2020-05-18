@@ -1,0 +1,2 @@
+Se tiene un puntero tipo base y se asigna a un objeto en heap memory de tipo derivado. 
+Ambas clases tienen definida la función display. Si creo un objeto tipo clase base y lanzo el mensaje se ejecuta el metodo de clase base, sin embargo, si meto virtual en el metodo de la clase base se ejecutará el metodo de la clase derivada. 
