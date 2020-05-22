@@ -1,0 +1,23 @@
+Tener una plantilla en una clase se debe escribir antes de la clase, esto: 
+
+template<class T>
+
+class Stack
+
+{
+ 
+ private: 
+
+   T s[10];
+
+   T top:
+
+ public:
+
+  void push(T x);
+
+  T pop();
+
+};
+
+Es cambiar los tipos de datos por T.
