@@ -49,4 +49,8 @@ T Stack<T>::pop()
 ¿Cómo instanciarlo?
 
 Stack<int> s; // objeto con tipos de datos enteros
+
+
 Stack<float> s2; // con tipos de datos float
+
+Esto también está disponible en JAVA
