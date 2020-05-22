@@ -21,3 +21,15 @@ class Stack
 };
 
 Es cambiar los tipos de datos por T.
+
+***
+Por otro lado, para la implementación del método de la clase, se hace esto: 
+
+template <class T>
+
+void Stack<T>::push(T x)
+{
+
+ ...
+
+}
