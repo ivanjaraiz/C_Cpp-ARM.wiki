@@ -27,9 +27,26 @@ Por otro lado, para la implementación del método de la clase, se hace esto:
 
 template <class T>
 
-void Stack<T>::push(T x)
+void Stack<T>::push(T x) // como se ve, tenemos que poner <T>
 {
 
  ...
 
 }
+
+template<class T>
+
+T Stack<T>::pop()
+
+{
+
+...
+
+}
+
+***
+
+¿Cómo instanciarlo?
+
+Stack<int> s; // objeto con tipos de datos enteros
+Stack<float> s2; // con tipos de datos float
