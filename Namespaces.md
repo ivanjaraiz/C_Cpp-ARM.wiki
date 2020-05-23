@@ -4,9 +4,7 @@ Tenemos que eliminar la ambiguedad si, por ejemplo, dos fucniones se llaman igua
 
 namespace First
 {
-
 void fun()
-
 {
 
 cout<<"First";
