@@ -4,7 +4,9 @@ Tenemos que eliminar la ambiguedad si, por ejemplo, dos fucniones se llaman igua
 
 namespace First
 {
+
 void fun()
+
 {
 
 cout<<"First";
@@ -13,7 +15,7 @@ cout<<"First";
 
 }
 
-namespace second
+namespace Second
 
 {
 
@@ -23,4 +25,32 @@ void func()
 
 cout<<"second";
 }
+
 }
+
+
+int main()
+
+{
+
+First::func();
+
+Second::func();
+
+}
+
+
+Dentro de un namespace puedes hacer muuuchas cosas, no solo una función. 
+Una manera de trabajar con namespace es: 
+
+using namespace First
+
+int main()
+...
+
+func(); // Esto es para la función first
+
+second::func(); // Esto es para la función sencond
+
+
+Se puede tener la clases y namespaces en diferentes headers y luego usarlas... en el mismo main. 
